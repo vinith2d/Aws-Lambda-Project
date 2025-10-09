@@ -69,7 +69,7 @@ The AWS Contact Portal is a serverless application consisting of the following c
 6. Note the **Invoke URL** to use in your HTML form.  
 
 **Example form action:**
-```html
+
 <form method="POST" action="https://<api-id>.execute-api.<region>.amazonaws.com/dev/contact">
 
 # AWS Contact Portal
